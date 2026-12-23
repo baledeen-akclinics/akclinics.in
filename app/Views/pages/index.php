@@ -281,7 +281,7 @@
                 <div class="txt-widget-data">
                   <h5 class="h5-md steelblue-color">Dr. Kapil Dua</h5>
                   <span> Chairman & Chief Hair Transplant Surgeon</span>
-                  <p class="blue-color">+91 97791 62190</p>
+                  <p class="blue-color">+91 63863 05473</p>
                 </div>
               </div>
               <p class="p-sm">Dr. Kapil Dua provides more than just the best hair transplant near you – he instills a
@@ -292,8 +292,8 @@
               <h5 class="h5-md mb-20">Need Help?</h5>
               <p class="p-sm"> Suffering from active hair loss or baldness? Book your appointment now and consult with
                 India's leading hair transplant surgeon in Bangalore for best advice. </p>
-              <a href="tel: 9779162190" class="btn btn-blue blue-hover mt-10"
-                style="text-align: center;display: block;"><i class="fa fa-phone"></i> +91 97791 62190</a>
+              <a href="tel: 6386305473" class="btn btn-blue blue-hover mt-10"
+                style="text-align: center;display: block;"><i class="fa fa-phone"></i> +91 63863 05473</a>
             </div>
           </aside>
         </div>
@@ -456,7 +456,7 @@
     bottom: 26px;
     border-radius: 45px;
     left: 21px;
-    z-index: 1050;" class="shake"><a href="tel:9779162190" style="color:#fff; text-decoration:none;font-size: 30px;"><i
+    z-index: 1050;" class="shake"><a href="tel:6386305473" style="color:#fff; text-decoration:none;font-size: 30px;"><i
             class="fa fa-phone" style="font-size:30px;padding: 12px 16px;"></i></a></div>
       <div class="m_whatsapp" style="height: 55px;
     width: 55px;
@@ -468,7 +468,7 @@
     left: 91px;
     box-shadow: 0 1px 12px #000;
     z-index: 1050;
-    display: block;"><a data-action="open" data-phone="919779162190" data-message="Hi."
+    display: block;"><a data-action="open" data-phone="916386305473" data-message="Hi."
           href="https://wa.akclinics.com/AKC1156" target="_blank" style="color:#fff; text-decoration:none;"><i
             class="fa fa-whatsapp" style="font-size:40px;padding: 9px 11px;"></i></a></div>
     </div>
@@ -482,10 +482,10 @@
         <li class="list-inline-item text-center mr-4"> <a href="mailto:info@akclinics.com" class="ico-facebook"><i
               class="fab fa fa-envelope-o mb-0 fa-1x" style="color:#333333; font-size:15px;"></i><br>
             Email Us</a> </li>
-        <li class="list-inline-item text-center ml-auto mr-4"> <a href="tel:9779162190" class="ico-facebook "><i
+        <li class="list-inline-item text-center ml-auto mr-4"> <a href="tel:6386305473" class="ico-facebook "><i
               class="fab fa fa-phone mb-0 fa-1x" style="color: #eb2866; font-size: 17px;"></i><br>
             Call Us</a> </li>
-        <li class="list-inline-item text-center ml-auto mr-4"> <a data-action="open" data-phone="919779162190"
+        <li class="list-inline-item text-center ml-auto mr-4"> <a data-action="open" data-phone="916386305473"
             data-message="Hi." href="https://wa.akclinics.com/AKC1156" target="_blank" class=""><i class="fa fa-whatsapp mb-0"
               style="font-size:19px; color:green;"></i> <br>
             Whatsapp</a> </li>

@@ -23,7 +23,7 @@
           <h1 class="section-id blue-color" style="width:100%;">Clinic Address</h1>
           <div class="col-md-6">
             <div class="contact-box mb-40">
-              <p><i class="fa fa-map-marker" style="font-size:18px;"></i>&nbsp;&nbsp;&nbsp;1st Floor, 316 The Mayfair, 100 Feet Road</p>
+              <p><i class="fa fa-map-marker" style="font-size:18px;"></i>&nbsp;&nbsp;&nbsp;149, 10th Cross Rd, Indira Nagar</p>
               <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Indiranagar, Bengaluru, Karnataka-560038</p>
 
             </div>
@@ -32,7 +32,7 @@
           <div class="col-md-6">
             <div class="contact-box mb-40">
               <p><i class="fa fa-envelope-o"></i>&nbsp; Email &nbsp;&nbsp;&nbsp;: info@akclinics.in</p>
-              <p><i class="fa fa-mobile"></i>&nbsp;&nbsp;&nbsp;Mobile &nbsp;: <a href="tel:+919779162190">+919779162190</a></p>
+              <p><i class="fa fa-mobile"></i>&nbsp;&nbsp;&nbsp;Mobile &nbsp;: <a href="tel:+916386305473">+916386305473</a></p>
             </div>
           </div>
           <div class="col-md-12">
