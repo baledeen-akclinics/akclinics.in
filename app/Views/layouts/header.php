@@ -2,13 +2,13 @@
 	<span class="smllogo">
 		<img data-src="<?= base_url('images/logo-ak.webp') ?>" class="img-mobile lazyloaded "  alt="mobile-logo" src="<?= base_url('images/logo-ak.webp') ?>"/>
 		</span>
-	<a href="tel:9779162190" class="callusbtn"><i class="fas fa fa-phone"></i></a> </div>
+	<a href="tel:6386305473" class="callusbtn"><i class="fas fa fa-phone"></i></a> </div>
 <div class="wsmainfull menu clearfix">
   <div class="headtoppart clearfix">
     <div class="bg-blue">
       <div class="headerwp clearfix">
          <div class="headertopleft">
-          <div class="address clearfix"><span style="font-weight:500;">Phone & Whatsapp</span> <span style="font-weight:500;"><i class="fa fa-phone" style="font-size:18px; position:relative; top:1px; right:2px;font-weight:500;"></i> : +91 97791 62190</span> </div>
+          <div class="address clearfix"><span style="font-weight:500;">Phone & Whatsapp</span> <span style="font-weight:500;"><i class="fa fa-phone" style="font-size:18px; position:relative; top:1px; right:2px;font-weight:500;"></i> : +91 63863 05473</span> </div>
         </div>
         <div class="headertopright">
 			<a class="facebookicon" title="Facebook" href="https://www.facebook.com/AKClinics" target="_blank"><i class="fab fa fa-facebook-f"></i> <span class="mobiletext02">Facebook</span></a>

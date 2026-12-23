@@ -147,12 +147,11 @@
       <div class="col-md-6 col-lg-3 m-hide">
         <div class="footer-box mb-20 mimg">
           <h5 class="h5-xs">OUR LOCATION</h5>
-          <p><i class="fa fa-map-marker" style="font-size:16px;"></i> &nbsp;&nbsp; 1st Ffloor, 316 The Mayfair<br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;100 Feet Rd, Indiranagar <br>
-            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bengaluru, Karnataka 560038</p>
+          <p><i class="fa fa-map-marker" style="font-size:16px;"></i> &nbsp;&nbsp; 149, 10th Cross Rd, Indira Nagar<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Indiranagar, Bengaluru, Karnataka 560038</p>
           <p class="foo-email mt-10"><i class="fa fa-envelope-o"></i> &nbsp;Email &nbsp;&nbsp;&nbsp;&nbsp;:
             info@akclinics.in</p>
-          <p class="fot_leftp"><i class="fa fa-mobile" style="font-size:20px;"></i> &nbsp;&nbsp;Mobile: +91 97791 62190
+          <p class="fot_leftp"><i class="fa fa-mobile" style="font-size:20px;"></i> &nbsp;&nbsp;Mobile: +91 63863 05473
           </p>
         </div>
       </div>
@@ -161,12 +160,12 @@
           <h5 class="h5-xs">OUR &nbsp;LOCATION</h5>
           <div class="row mt-10">
             <div class="col-6 offset-1 co-lg-6 col-md-6">
-              <p class="text-left"><i class="fa fa-map-marker"></i>&nbsp; 1st Floor, 316 The Mayfair, 100 Feet Rd,
+              <p class="text-left"><i class="fa fa-map-marker"></i>&nbsp; 149, 10th Cross Rd, Indira Nagar,
                 Indiranagar, Bengaluru, Karnataka 560038</p>
             </div>
             <div class="col-5 co-lg-6 col-md-6" style="position:relative; right:16px;">
               <p class="fot_leftp text-left"><span class="fot_leftphone"><i class="fa fa-mobile" style="font-size:20px;position: relative;
-                right: 3px;"></i><a href="tel:+919779162190">+919779162190</a></span></p>
+                right: 3px;"></i><a href="tel:+916386305473">+916386305473</a></span></p>
               <p class="foo-email text-left"><i class="fa fa-envelope-o"></i><a href="mailto:info@akclinics.in"
                   style="text-decoration:none;">&nbsp; info@akclinics.in</a></p>
             </div>
@@ -232,11 +231,11 @@
             style="color:#333333; font-size:15px;"></i><br>Email Us</a>
       </li>
       <li class="list-inline-item text-center ml-auto ">
-        <a href="tel:9779162190" class="ico-facebook "><i class="fab fa fa-phone mb-0 fa-1x"
+        <a href="tel:6386305473" class="ico-facebook "><i class="fab fa fa-phone mb-0 fa-1x"
             style="color: #ff9000; font-size: 17px;"></i><br>Call Us</a>
       </li>
       <li class="list-inline-item text-center ml-auto">
-        <a data-action="open" data-phone="919779162190" data-message="Hi." href="https://wa.akclinics.com/AKC1156"
+        <a data-action="open" data-phone="916386305473" data-message="Hi." href="https://wa.akclinics.com/AKC1156"
           target="_blank" class=""><i class="fa fa-whatsapp mb-0" style="font-size:19px; color:green;"></i>
           <br>Whatsapp</a>
       </li>
@@ -266,7 +265,7 @@
   ],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "1st Floor, 316 The Mayfair, 100 Feet Rd",
+    "streetAddress": "149, 10th Cross Rd, Indira Nagar",
     "addressLocality": "Indiranagar",
     "addressRegion": "Bangalore",
     "postalCode": "560038",
@@ -275,7 +274,7 @@
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "Office",
-    "telephone": "[+91 9779162190]",
+    "telephone": "[+91 6386305473]",
     "email": "info@akclinics.in"
   },
   "sameAs": [

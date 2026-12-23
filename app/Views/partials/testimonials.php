@@ -82,7 +82,7 @@
     bottom: 26px;
     border-radius: 45px;
     left: 21px;
-    z-index: 1050;" class="shake"><a href="tel:9779162190" style="color:#fff; text-decoration:none;font-size: 30px;"><i class="fa fa-phone" style="font-size:30px;padding: 12px 16px;"></i></a></div>
+    z-index: 1050;" class="shake"><a href="tel:6386305473" style="color:#fff; text-decoration:none;font-size: 30px;"><i class="fa fa-phone" style="font-size:30px;padding: 12px 16px;"></i></a></div>
 <div class="m_whatsapp" style="height: 55px;
     width: 55px;
     background-color: #01e675;
@@ -93,7 +93,7 @@
     left: 91px;
     box-shadow: 0 1px 12px #000;
     z-index: 1050;
-    display: block;"><a data-action="open" data-phone="919779162190" data-message="Hi." href="https://wa.akclinics.com/AKC1156" target="_blank" style="color:#fff; text-decoration:none;"><i class="fa fa-whatsapp" style="font-size:40px;padding: 9px 11px;"></i></a></div>
+    display: block;"><a data-action="open" data-phone="916386305473" data-message="Hi." href="https://wa.akclinics.com/AKC1156" target="_blank" style="color:#fff; text-decoration:none;"><i class="fa fa-whatsapp" style="font-size:40px;padding: 9px 11px;"></i></a></div>
 </div>
 
 </div>

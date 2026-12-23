@@ -258,7 +258,7 @@ echo view('partials/book_appointment');
     bottom: 26px;
     border-radius: 45px;
     left: 21px;
-    z-index: 1050;" class="shake"><a href="tel:9779162190" style="color:#fff; text-decoration:none;font-size: 30px;"><i class="fa fa-phone" style="font-size:30px;padding: 12px 16px;"></i></a></div>
+    z-index: 1050;" class="shake"><a href="tel:6386305473" style="color:#fff; text-decoration:none;font-size: 30px;"><i class="fa fa-phone" style="font-size:30px;padding: 12px 16px;"></i></a></div>
 <div class="m_whatsapp" style="height: 55px;
     width: 55px;
     background-color: #01e675;
@@ -269,7 +269,7 @@ echo view('partials/book_appointment');
     left: 91px;
     box-shadow: 0 1px 12px #000;
     z-index: 1050;
-    display: block;"><a data-action="open" data-phone="919779162190" data-message="Hi." href="https://wa.akclinics.com/AKC1156" target="_blank" style="color:#fff; text-decoration:none;"><i class="fa fa-whatsapp" style="font-size:40px;padding: 9px 11px;"></i></a></div>
+    display: block;"><a data-action="open" data-phone="916386305473" data-message="Hi." href="https://wa.akclinics.com/AKC1156" target="_blank" style="color:#fff; text-decoration:none;"><i class="fa fa-whatsapp" style="font-size:40px;padding: 9px 11px;"></i></a></div>
 </div>
 <?= $this->endSection() ?>
 
@@ -282,10 +282,10 @@ echo view('partials/book_appointment');
 <a href="mailto:info@akclinics.in" class="ico-facebook"><i class="fab fa fa-envelope-o mb-0 fa-1x" style="color:#333333; font-size:15px;"></i><br>Email Us</a>
 </li>
 <li class="list-inline-item text-center ml-auto mr-4">
-<a href="tel:9779162190" class="ico-facebook "><i class="fab fa fa-phone mb-0 fa-1x" style="color: #eb2866; font-size: 17px;"></i><br>Call Us</a>
+<a href="tel:6386305473" class="ico-facebook "><i class="fab fa fa-phone mb-0 fa-1x" style="color: #eb2866; font-size: 17px;"></i><br>Call Us</a>
 </li>
 <li class="list-inline-item text-center ml-auto mr-4">
-<a data-action="open" data-phone="919779162190" data-message="Hi." href="https://wa.akclinics.com/AKC1156" target="_blank" class=""><i class="fa fa-whatsapp mb-0" style="font-size:19px; color:green;"></i> <br>Whatsapp</a>
+<a data-action="open" data-phone="916386305473" data-message="Hi." href="https://wa.akclinics.com/AKC1156" target="_blank" class=""><i class="fa fa-whatsapp mb-0" style="font-size:19px; color:green;"></i> <br>Whatsapp</a>
 </li>
 <li class="list-inline-item text-center ml-auto">
 <a href="/book-appointment.php" class="ico-facebook"><i class="fab fa fa-calendar mb-0 fa-1x" style="color:#5bb0cf; font-size: 15px;"></i><br>Appointment</a>

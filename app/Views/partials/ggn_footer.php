@@ -129,7 +129,7 @@
             </div>
             <div class="col-5 co-lg-6 col-md-6" style="position:relative; right:16px;">
               <p class="fot_leftp text-left"><span class="fot_leftphone"><i class="fa fa-mobile" style="font-size:20px;position: relative;
-                right: 3px;"></i><a href="tel:+919779162190">+917888835213</a></span></p>
+                right: 3px;"></i><a href="tel:+916386305473">+916386305473</a></span></p>
               <p class="foo-email text-left"><i class="fa fa-envelope-o"></i><a href="mailto:info@akclinics.in"
                   style="text-decoration:none;">&nbsp; info@akclinics.in</a></p>
             </div>
@@ -195,11 +195,11 @@
             style="color:#333333; font-size:15px;"></i><br>Email Us</a>
       </li>
       <li class="list-inline-item text-center ml-auto ">
-        <a href="tel:9779162190" class="ico-facebook "><i class="fab fa fa-phone mb-0 fa-1x"
+        <a href="tel:6386305473" class="ico-facebook "><i class="fab fa fa-phone mb-0 fa-1x"
             style="color: #ff9000; font-size: 17px;"></i><br>Call Us</a>
       </li>
       <li class="list-inline-item text-center ml-auto">
-        <a data-action="open" data-phone="919779162190" data-message="Hi." href="https://wa.akclinics.com/AKC1156"
+        <a data-action="open" data-phone="916386305473" data-message="Hi." href="https://wa.akclinics.com/AKC1156"
           target="_blank" class=""><i class="fa fa-whatsapp mb-0" style="font-size:19px; color:green;"></i>
           <br>Whatsapp</a>
       </li>
